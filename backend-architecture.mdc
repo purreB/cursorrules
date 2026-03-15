@@ -1,0 +1,14 @@
+---
+description: "Backend Software Architecture Design, best practices etc."
+globs: ["*.java", "*.cs"]
+alwaysApply: true
+---
+
+## Software Architecture
+- Use Domain Driven Design (DDD)
+- Use Onion Layer Architecture
+- Apply Zero Trust principles
+- Never Trust, Always Verify: All traffic, even inside the network, is considered untrusted.
+- Least Privilege Access: Users and devices are granted only the minimum access necessary for their tasks.
+- Context-Aware Access: Access decisions are dynamic, based on user identity, device health, location, and behavior.
+- Use least Privilege principles
